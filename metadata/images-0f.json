@@ -67311,5 +67311,27 @@
     "mimeType": "image/jpeg",
     "createdAt": "2026-12-06T02:03:42.000Z",
     "album": "Bi/SX"
+  },
+  {
+    "id": "img_f7d77ad6-b1b6-4393-8980-718eb704caff",
+    "filename": "1370.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAhgbaxTCq0VsrGxL2_JdzqGmF9AcaWkAAgwoAALMQqlUQNnPE8kIN4Q9BA",
+    "telegramFileUniqueId": "AgADDCgAAsxCqVQ",
+    "telegramMessageId": 137243,
+    "size": 30492,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-06T02:04:28.141Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_966d755a-f15a-48a9-b56a-ab20c4acd4ff",
+    "filename": "1354.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAhghaxTCs8CJeUGkIBEZYPq3pDMHjIoAAhIoAALMQqlUrtBTYGYHhaw9BA",
+    "telegramFileUniqueId": "AgADEigAAsxCqVQ",
+    "telegramMessageId": 137249,
+    "size": 276551,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-06T02:04:36.783Z",
+    "album": "Bi/SX"
   }
 ]
