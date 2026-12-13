@@ -69419,5 +69419,60 @@
     "mimeType": "image/jpeg",
     "createdAt": "2026-12-13T07:00:59.268Z",
     "album": "Bi/SX"
+  },
+  {
+    "id": "img_8ea9aef9-23c1-4371-8527-fa79a54fce19",
+    "filename": "00006.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAiNXax5Cwy8Vcb_5or1G2NfXF49DeeIAAignAALUGfBU9HJo98jVlrs9BA",
+    "telegramFileUniqueId": "AgADKCcAAtQZ8FQ",
+    "telegramMessageId": 140119,
+    "size": 140242,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-13T07:01:23.926Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_7ead4193-fad6-42f3-9f07-2bc027fa6339",
+    "filename": "00008.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAiNZax5CxfLUVNJaArwkLe5MRM6VTCYAAionAALUGfBUJ5g1fJt9B6c9BA",
+    "telegramFileUniqueId": "AgADKicAAtQZ8FQ",
+    "telegramMessageId": 140121,
+    "size": 138495,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-13T07:01:25.987Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_f6b9a2af-e8ba-4281-94ed-81467bc5c209",
+    "filename": "00011.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAiNcax5CyYU6w7ghXDw01ROJ9rK2NGoAAi0nAALUGfBUCoYw7qDn6vo9BA",
+    "telegramFileUniqueId": "AgADLScAAtQZ8FQ",
+    "telegramMessageId": 140124,
+    "size": 276968,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-13T07:01:29.364Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_7138e5ea-7d1d-4bd1-8006-33122f738599",
+    "filename": "00013.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAiNeax5Cy2H3Fyl8k3Anw_C2kWLKiokAAi8nAALUGfBU6b5OCnKbBrM9BA",
+    "telegramFileUniqueId": "AgADLycAAtQZ8FQ",
+    "telegramMessageId": 140126,
+    "size": 247028,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-13T07:01:31.415Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_5dea211f-b5d1-4512-b5e1-96951d8a5be9",
+    "filename": "00014.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAiNfax5CzOGbg_ZWcLhyE7WPgc2SEKAAAjAnAALUGfBU6k_7tt1we9E9BA",
+    "telegramFileUniqueId": "AgADMCcAAtQZ8FQ",
+    "telegramMessageId": 140127,
+    "size": 305995,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-13T07:01:32.548Z",
+    "album": "Bi/SX"
   }
 ]
