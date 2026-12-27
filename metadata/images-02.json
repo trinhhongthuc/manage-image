@@ -71203,5 +71203,49 @@
     "mimeType": "image/jpeg",
     "createdAt": "2026-12-27T02:07:44.841Z",
     "album": "Bi/SX"
+  },
+  {
+    "id": "img_badb7a47-6294-4d2e-9765-77731ede6152",
+    "filename": "1520304053498360-0113.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAi8eazBzh5u57kOfDof0nPCPIRqGdy8AAnErAAK1n4BVr2R2nGvPsfI9BA",
+    "telegramFileUniqueId": "AgADcSsAArWfgFU",
+    "telegramMessageId": 143134,
+    "size": 190999,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-27T02:10:16.929Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_3d866a44-223b-47b7-b41f-16750c134ed2",
+    "filename": "1520303403498425-0115.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAi8gazBzifjB6BEE8fuUHZ8K9s4doIYAAnMrAAK1n4BVSS3AAwHj6Q09BA",
+    "telegramFileUniqueId": "AgADcysAArWfgFU",
+    "telegramMessageId": 143136,
+    "size": 179933,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-27T02:10:18.575Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_1f9e5ef5-31a9-4041-a122-914838b98a12",
+    "filename": "1520169160178516-0116.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAi8hazBzif6fhWDoQP_4A2Ho1nZMfisAAnQrAAK1n4BVXR7tC77FzGE9BA",
+    "telegramFileUniqueId": "AgADdCsAArWfgFU",
+    "telegramMessageId": 143137,
+    "size": 125399,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-27T02:10:19.368Z",
+    "album": "Bi/SX"
+  },
+  {
+    "id": "img_38139c42-3972-44aa-87d1-24bf59705742",
+    "filename": "1520167893511976-0117.jpg",
+    "telegramFileId": "BQACAgUAAyEGAAMBBamymwABAi8iazBzipc1xm2cq7mHnl15G_Ikr4UAAnUrAAK1n4BVbFeUNdY3vhs9BA",
+    "telegramFileUniqueId": "AgADdSsAArWfgFU",
+    "telegramMessageId": 143138,
+    "size": 183749,
+    "mimeType": "image/jpeg",
+    "createdAt": "2026-12-27T02:10:20.149Z",
+    "album": "Bi/SX"
   }
 ]
